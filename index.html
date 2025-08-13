@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+        <!-- Custom CSS -->
+        <link href="index.css" rel="stylesheet">
+        
+        <!-- Font and Icon Stylesheets -->
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+        <link href="https://fonts.cdnfonts.com/css/stroke" rel="stylesheet">
+        <link href="https://fonts.cdnfonts.com/css/rosmatika" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+        <!-- Additional Libraries CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head> 
+
+<body>
+    <div class="bgAnimation" id="bgAnimation">
+        <div class="backgroundAmim">
+            
+        </div>
+    </div>
+      
+    <section class="home" id="homeContent">
+        <div class="container">
+            <div class="navbar-div align-items-center d-flex flex-column">
+                
+                <img src="image/image.png" width="150px" class="my-img" data-bs-toggle="tooltip" data-bs-placement="right" data-bs-title="Namaste 🙏">
+                <h2 class="text-light mt-4"><span>Rochak </span>Neupane</h2>
+                <p class="text text-light mb-1 mt-1">I'm a <span class="write"></span></p>
+                <p class="my-intro fs-6 mt-0 text-center"> Enthusiast in turning front-end dreams into reality while managing the back-end mess! </p>
+                
+            </div>
+            <button id="themeToggle">
+                <i class="ri-sun-fill"></i>
+            </button>
+            <button type="button" class="about-me" data-bs-toggle="modal" data-bs-target="#exampleModal">About me</button>
+
+            <!-- Modal -->
+
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header modal-header-updated mb-0 pb-0">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body mt-0 text-start">
+                <div class="card card-updated">
+                    <div class="card-body">
+                      <h5 class="card-title fs-2">About me</h5>
+                      <strong class="my-story">My story</strong>
+                      <p class="card-text">I never imagined I’d be a coder. In school and even my +2, web dev wasn’t my thing. But one day, a random YouTube video sparked my curiosity. I started learning HTML, CSS, and JavaScript. Fast forward, and I’ve plunged deep into Laravel with PHP and React.js on the front end. From zero interest to full-stack passion—all it took was one click!</p>
+                      <a href="#" class="btn btn-primary">Get in touch</a>
+                      <div class="other-details mt-3">
+                        <div class="row">
+                            <div class="col col-sm-12">
+                                <h6>AGE: <span>20</span></h6>
+                                <h6>PHONE: <span>+977 9810422143</span></h6>
+                            </div>
+                            <div class="col col-sm-12">
+                                <h6>RESIDENCE: <span>NEPAL🇳🇵</span></h6>
+                                <h6>EMAIL: <span>rochakneupane5@gmail.com</span></h6>
+
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+        </div>
+    </section>
+
+    <nav class="menu">
+        <input type="checkbox" href="#" class="menu-open" name="menu-open" id="menu-open">
+        <label class="menu-open-button" for="menu-open" id="toggleButton">
+         <span class="text-light fs-6 p-2">Hit Me Up!</span>
+       </label>
+     
+        <a href="https://www.facebook.com/rochak.neupane.5" target="_blank" class="menu-item blue"> <i class="ri-facebook-fill"></i> </a>
+        <a href="https://www.instagram.com/me_rochak/" target="_blank" class="menu-item green"> <i class="ri-github-fill"></i> </a>
+        <a href="https://github.com/99rochakLadddd" target="_blank" class="menu-item red"> <i class="ri-instagram-fill"></i> </a>
+        <a href="twitter.com" target="_blank" class="menu-item purple"> <i class="ri-twitter-x-line"></i> </a>
+        <a href="mailto:rochakneupane5@gmail.com" target="_blank" class="menu-item orange"> <i class="ri-mail-fill"></i> </a>
+        <a href="https://www.linkedin.com/in/rochak-neupane-986561283/" target="_blank" class="menu-item lightblue"> <i class="ri-linkedin-fill"></i> </a>
+     </nav>
+
+    <section class="my-skills">
+        <div class="container">
+            <div class="skills-content">
+                <h2 class="text-center mb-4">Skills</h2>
+                <div class="row text-center">
+                    <div class="col-md-4 text-center">
+                        <h5>Frontend</h5>
+                        <div class="d-flex justify-content-center flex-wrap gap-3">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" width="40" height="40">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" width="40" height="40">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40">
+                          <img src="image/bootstrap.png" alt="Bootstrap" width="40" height="40">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="40" height="40">
+                        </div>
+                      </div>
+                      
+                    <div class="col-md-4">
+                      <h5>Backend</h5>
+                      <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <img src="image/laravel.png" alt="Bootstrap" width="40" height="40">
+                        <!-- Add more backend techs here -->
+                      </div>
+
+                    </div>
+                    <div class="col-md-4">
+                      <h5>Tools & Others</h5>
+                      <p>Git, GitHub, VS Code and Figma</p>
+                    </div>
+                  </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+      <script src="index.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+      <script src="https://cdn.lordicon.com/lordicon.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+      
+      <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+    </script>
+
+    <script>
+        const toggleButton = document.getElementById('toggleButton');
+        const homeContent = document.getElementById('homeContent');
+
+        let isHomeContentVisible = true;
+
+        toggleButton.addEventListener('click', function() {
+            if (isHomeContentVisible) {
+                homeContent.style.display = 'none'; 
+            } else {
+                homeContent.style.display = 'block'; 
+            }
+            isHomeContentVisible = !isHomeContentVisible; 
+        });
+    </script>
+
+</body>
+
+</html>
